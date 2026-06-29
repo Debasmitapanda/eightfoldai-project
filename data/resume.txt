@@ -1,0 +1,14 @@
+Amit Sharma
+Email: amit.sharma@gmail.com
+Phone: +91 98765 43210
+GitHub: github.com/amitsharma
+
+Work Experience:
+Google - Senior Engineer
+2021 - Present
+
+Amazon - Software Engineer
+2019 - 2021
+
+Skills:
+Python, Golang, AWS, Docker, Kubernetes

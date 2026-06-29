@@ -1,0 +1,32 @@
+{
+  "full_name": "Amit Sharma",
+  "emails": [
+    "amit.sharma@gmail.com"
+  ],
+  "phones": [
+    "+91 98765 43210"
+  ],
+  "location": {
+    "city": "Bangalore",
+    "region": "Karnataka",
+    "country": "India"
+  },
+  "links": {
+    "github": "https://github.com/amitsharma"
+  },
+  "headline": "Senior Software Engineer",
+  "years_experience": 5.0,
+  "skills": [
+    "Python",
+    "Golang",
+    "AWS"
+  ],
+  "experience": [
+    {
+      "company": "Google",
+      "title": "Senior Software Engineer",
+      "start": "2021-06",
+      "end": "Present"
+    }
+  ]
+}
