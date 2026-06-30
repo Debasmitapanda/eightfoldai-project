@@ -119,10 +119,16 @@ A production-grade, extensible data engineering pipeline designed to ingest cand
 
 ## Running Instructions
 
-### Run the Pipeline
-Run the transformer end-to-end against the sample data:
+### Run the Pipeline (Default Configuration)
+Run the transformer end-to-end against the sample data using the default layout schema:
 ```bash
 python main.py --input data/ --config config.json --output output.json
+```
+
+### Run the Pipeline (Custom Configuration)
+Run the transformer with a customized projection layout (e.g., omitting confidence scores and filtering fields):
+```bash
+python main.py --input data/ --config config_custom.json --output output_custom.json
 ```
 
 ### Run the Tests
@@ -130,6 +136,13 @@ Execute the unit and integration tests with Pytest:
 ```bash
 pytest tests/ -vv
 ```
+
+---
+
+## Submission Deliverables
+- **`technical_design.pdf`**: The one-page design document summarizing architecture, schemas, and algorithms.
+- **`output.json`**: Output produced by the default configuration.
+- **`output_custom.json`**: Output produced by the custom configuration.
 
 ---
 
