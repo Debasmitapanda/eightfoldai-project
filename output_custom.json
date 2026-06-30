@@ -1,0 +1,21 @@
+[
+  {
+    "full_name": "Amit Sharma",
+    "primary_email": "amit.sharma@gmail.com",
+    "skills": [
+      "Python",
+      "Golang",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  {
+    "full_name": "Priya Patel",
+    "primary_email": "patel.priya@outlook.com",
+    "skills": [
+      "React",
+      "Product Management"
+    ]
+  }
+]
